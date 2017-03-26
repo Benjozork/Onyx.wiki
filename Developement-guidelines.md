@@ -1,5 +1,5 @@
 ## Version numbering
-Uses [Semantic Versioning 2.0.0](http://semver.org/)
+Uses [Semantic Versioning 2.0.0](http://semver.org/)  
 MAJOR.MINOR.PATCH  
 * Increment MAJOR when changes are introduced that break backwards compatibility  
 * Increment MINOR when changes are introduced that DO NOT break backwards compatibility  
