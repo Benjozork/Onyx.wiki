@@ -6,5 +6,5 @@ A collection that cycles through it's content; incrementing the current index ea
 ## RandomList
 A collection that returns a random entry each time `RandomList#next()` is called.
 
-# Utils
+## Utils
 This class provides a few useful methods to manipulate various types of data. See javadocs for the list of all methods.
