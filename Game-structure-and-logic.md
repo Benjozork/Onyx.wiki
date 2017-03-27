@@ -3,7 +3,7 @@ The underlying logic beneath the Onyx client is explained here.
 ## Game states
 Onyx handles game states using the `OnyxGame` and `GameManager` class.
 There are currently two different states:  
-* **GameScreen** Manages the screen an logic while the player is playing a level.
+* **GameScreen** Manages the screen and logic while the player is playing a level.
 * **MenuScreen** Displays the game's various menus while the player is navigating through them, and is not in a level.
 
 ## GameManager class
