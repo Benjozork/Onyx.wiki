@@ -1,3 +1,7 @@
+## Contributing
+Never open PRs directly to `master`; They will be deleted.  
+Always develop new releases in `test`, and merge into `master` when the corresponding milestone is met.  
+
 ## Version numbering
 Uses [Semantic Versioning 2.0.0](http://semver.org/)  
 MAJOR.MINOR.PATCH  
