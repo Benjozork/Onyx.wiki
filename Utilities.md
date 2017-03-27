@@ -1,0 +1,10 @@
+Onyx provides a few utilities in the `me.benjozork.onyx` package that can be used to ease developement.
+
+## CycleList
+A collection that cycles through it's content; incrementing the current index each time `CycleList#next()` is called.
+
+## RandomList
+A collection that returns a random entry each time `RandomList#next()` is called.
+
+# Utils
+This class provides a few useful methods to manipulate various types of data. See javadocs for the list of all methods.
