@@ -1,4 +1,4 @@
-Onyx provides a few utilities in the `me.benjozork.onyx` package that can be used to ease developement.
+Onyx provides a few utilities in the `me.benjozork.onyx.utils` package that can be used to ease developement.
 
 ## CycleList
 A collection that cycles through it's content; incrementing the current index each time `CycleList#next()` is called.
