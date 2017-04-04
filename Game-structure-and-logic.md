@@ -3,8 +3,14 @@ The underlying logic beneath the Onyx client is explained here.
 ## Game states
 Onyx handles game states using the `OnyxGame`, `GameManager` and `ScreenManager` classes.
 There are currently two different states:  
-* **GameScreen** Manages the screen and logic while the player is playing a level.
-* **MenuScreen** Displays the game's various menus while the player is navigating through them, and is not in a level.
+
+## GameScreen
+Manages the screen and logic while the player is playing a level.
+### GameScreenManager
+Static class that allows access to `GameScreen`'s various elements; all methods throw an `IllegalArgumentException` if the `ScreenManager#getCurrentScreen()` does not return `GameScreen`.
+
+## MenuScreen
+Displays the game's various menus while the player is navigating through them, and is not in a level.
 
 ## GameManager
 `GameManager` is a static class that provides multiple elements (`SpriteBatches`, `ShapeRenderers` and `OrthographicCameras`) to different parts of the code.
