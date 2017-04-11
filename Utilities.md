@@ -6,5 +6,9 @@ A collection that cycles through it's content; incrementing the current index ea
 ## RandomList
 A collection that returns a random entry each time `RandomList#next()` is called.
 
+## CenteredDrawer
+Allows to get centered position vectors, for different centering configurations.  
+See javadocs for the list of all methods.  
+
 ## Utils
 This class provides a few useful methods to manipulate various types of data. See javadocs for the list of all methods.
