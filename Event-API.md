@@ -1,5 +1,4 @@
-Events are pushed to the event bus whenever something occurs in the game. They contain information about the event, as well  
-as `cancelled` and `timestamp` fields.  
+Events are pushed to the event bus whenever something occurs in the game. They contain information about the event, as well as `cancelled` and `timestamp` fields.  
 
 ## Listening to events
 First, you need to create a class that extends `EventProcessor`:  
@@ -13,7 +12,7 @@ public class MyEventListener extends EventProcessor {
 }
 ```
 
-Then, add methods that simply take the desired event as a parameter. You can use multiple parameters in one method as well.  
+Then, add methods that simply take the desired event as a parameter. They will be called anytime the event takes place. You can use multiple parameters in one method as well.  
 The methods can have any name.  
 ```java
 ...
@@ -25,7 +24,7 @@ public void myEventMethod(EntityDeathEvent e) {
 ...
 ```
 
-We then need to subscribe our listener to the event bus:  
+You then need to subscribe your listener to the event bus in the init code:  
 ```java
 EventHandler.subscribe(new MyEventListener());
 ```
@@ -37,4 +36,16 @@ EntityDeathEvent myEvent = new EntityDeathEvent();
 myEvent.entity = /* any entity */;
 myEvent.cause = DeathCause.KILLED;
 EventHandler.pushEvent(myEvent);
+```
+
+## Custom events
+Creating custom events is also extremely simple.
+```java
+package foo.bar;
+
+import me.benjozork.onyx.event.Event;
+
+public class MyEvent extends Event {
+    // Custom fields
+}   
 ```
