@@ -1,13 +1,13 @@
 Events are pushed to the event bus whenever something occurs in the game. They contain information about the event, as well as `cancelled` and `timestamp` fields.  
 
 ## Listening to events
-First, you need to create a class that extends `EventProcessor`:  
+First, you need to create a class that implements `EventListener`:  
 ```java
 package foo.bar;
 
-import me.benjozork.onyx.event.EventProcessor;
+import me.benjozork.onyx.event.EventListener;
 
-public class MyEventListener extends EventProcessor {
+public class MyEventListener implements EventListener {
 
 }
 ```
