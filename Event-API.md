@@ -26,7 +26,7 @@ public void myEventMethod(EntityDeathEvent e) {
 
 You then need to subscribe your listener to the event bus in the init code:  
 ```java
-EventHandler.subscribe(new MyEventListener());
+EventManager.subscribe(new MyEventListener());
 ```
 
 ## Pushing events
@@ -35,7 +35,7 @@ Pushing events is simple.
 EntityDeathEvent myEvent = new EntityDeathEvent();
 myEvent.entity = /* any entity */;
 myEvent.cause = DeathCause.KILLED;
-EventHandler.pushEvent(myEvent);
+EventManager.pushEvent(myEvent);
 ```
 
 ## Custom events
