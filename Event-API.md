@@ -12,8 +12,8 @@ public class MyEventListener extends EventProcessor {
 }
 ```
 
-Then, add methods that simply take the desired event as a parameter. They will be called anytime the event takes place. You can use multiple parameters in one method as well.  
-The methods can have any name.  
+Then, add methods that simply take the desired event as a parameter. They will be called anytime the event takes place.  
+The methods can have any name. WARNING: Do not put multiple parameters in the method, or the method won't register correctly.
 ```java
 ...
 
